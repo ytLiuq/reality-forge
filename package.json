@@ -1,0 +1,26 @@
+﻿{
+    "name":  "reality-forge",
+    "version":  "0.3.0",
+    "private":  true,
+    "type":  "module",
+    "bin":  {
+                "reality-check":  "./src/run.mjs"
+            },
+    "scripts":  {
+                    "doctor":  "node src/run.mjs doctor",
+                    "plan":  "node src/run.mjs plan",
+                    "init":  "node src/run.mjs init",
+                    "new":  "node src/run.mjs new",
+                    "run":  "node src/run.mjs run",
+                    "validate":  "node src/run.mjs validate",
+                    "summarize":  "node src/run.mjs summarize",
+                    "compare":  "node src/run.mjs compare",
+                    "lint":  "node src/run.mjs lint",
+                    "demo":  "node src/run.mjs run workspaces/demo --offline",
+                    "server":  "node src/server/start.mjs",
+                    "test":  "node tests/smoke.mjs \u0026\u0026 node tests/server.mjs"
+                },
+    "engines":  {
+                    "node":  "\u003e=20"
+                }
+}

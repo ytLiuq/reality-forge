@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Reality Check Final Summary",
+  "type": "object",
+  "required": [
+    "decision",
+    "confidence",
+    "reality_score",
+    "next_action",
+    "core_risk",
+    "mvp",
+    "top_risks"
+  ],
+  "properties": {
+    "decision": {
+      "type": "string",
+      "enum": ["continue", "shrink", "pivot", "pause", "kill"]
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "reality_score": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "next_action": {
+      "type": "string",
+      "minLength": 1
+    },
+    "core_risk": {
+      "type": "string",
+      "minLength": 1
+    },
+    "mvp": {
+      "type": "string",
+      "minLength": 1
+    },
+    "top_risks": {
+      "type": "array",
+      "items": { "type": "string" },
+      "minItems": 1
+    }
+  },
+  "additionalProperties": true
+}

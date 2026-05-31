@@ -1,0 +1,10 @@
+﻿services:
+  reality-check-agent:
+    build: ..
+    ports:
+      - "8787:8787"
+    env_file:
+      - ../.env
+    volumes:
+      - ../workspaces:/app/workspaces
+      - ../reports:/app/reports

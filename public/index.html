@@ -1,0 +1,85 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reality Check Agent Platform</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <aside>
+    <div class="brand">
+      <span>Reality Check</span>
+      <strong>Agent Platform</strong>
+    </div>
+    <nav>
+      <button data-view="overview" class="active">Overview</button>
+      <button data-view="workspaces">Workspaces</button>
+      <button data-view="create">New Workspace</button>
+      <button data-view="jobs">Jobs</button>
+      <button data-view="history">History</button>
+      <button data-view="audit">Audit</button>
+    </nav>
+  </aside>
+  <main>
+    <header>
+      <div>
+        <p id="status">Loading</p>
+        <h1 id="title">Overview</h1>
+      </div>
+      <div class="actions">
+        <input id="token" type="password" placeholder="API token">
+        <button id="refresh">Refresh</button>
+        <button id="portfolio">Refresh Portfolio</button>
+      </div>
+    </header>
+
+    <section id="overview" class="view active">
+      <div class="metrics" id="metrics"></div>
+      <div class="panel">
+        <h2>Agent Graph</h2>
+        <div id="agents" class="agents"></div>
+      </div>
+    </section>
+
+    <section id="workspaces" class="view">
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Workspace</th><th>Decision</th><th>Score</th><th>Status</th><th>Last Run</th><th>Run</th></tr></thead>
+          <tbody id="workspaceRows"></tbody>
+        </table>
+      </div>
+      <div id="summary" class="panel hidden"></div>
+    </section>
+
+    <section id="create" class="view">
+      <form id="createForm" class="form panel">
+        <label>Name<input name="name" required placeholder="my-product-idea"></label>
+        <label>Idea<textarea name="idea" rows="4" placeholder="One sharp paragraph"></textarea></label>
+        <label>Target Users<textarea name="targetUsers" rows="3" placeholder="Specific user segment"></textarea></label>
+        <label>Problem<textarea name="problem" rows="3" placeholder="Costly pain or urgency"></textarea></label>
+        <label>Initial Features<textarea name="features" rows="3" placeholder="Feature A; Feature B"></textarea></label>
+        <label>Constraints<textarea name="constraints" rows="3" placeholder="Two weeks; Low budget"></textarea></label>
+        <label>Competitors<textarea name="competitors" rows="3" placeholder="Competitor notes"></textarea></label>
+        <label>Research<textarea name="research" rows="3" placeholder="User quotes or evidence"></textarea></label>
+        <button type="submit">Create Workspace</button>
+      </form>
+    </section>
+
+    <section id="jobs" class="view">
+      <div id="jobList" class="job-list"></div>
+    </section>
+
+    <section id="history" class="view">
+      <div id="historyList" class="job-list"></div>
+    </section>
+
+    <section id="audit" class="view">
+      <div id="auditList" class="job-list"></div>
+    </section>
+  </main>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
+
+

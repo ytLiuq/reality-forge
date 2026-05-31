@@ -1,0 +1,9 @@
+﻿node_modules/
+.env
+reports/
+workspaces/*/reports/*.tmp
+workspaces/*/reports/*.md
+workspaces/*/reports/*.json
+workspaces/*/reports/_agent-prompts/
+workspaces/*/reports/*.html
+
